@@ -43,11 +43,3 @@ Group project for **GBA 6410 Social Media Analytics & Text Mining** (M.S. Busine
 | `Group7_LA_Reddit_Text_Mining_Report.pdf` | Final written report (68 pages) with all tables, charts, and recommendations |
 
 The notebook was built in Google Colab and reads data from Google Drive (`/content/drive/MyDrive/...`). To rerun it, collect the subreddit data and update those paths.
-
-## Team (Group 7)
-
-Adam Adrian Chua, Bianca Louise Del Castillo, Murat Avcu, Rhiana Le, Sara Roldan Calderon
-
-**My role (Rhiana Le):** I framed the project and wrote the research questions in the Introduction. I also wrote the Summary of Findings, which turns the topic modeling, sentiment, clustering, and engagement results into answers to each research question, along with the Limitations and Future Work sections. Authors of each section are listed in the report.
-
-Course: GBA 6410, Dr. Sonya Zhang. Shared with the team's agreement.
